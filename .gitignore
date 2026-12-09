@@ -24,3 +24,12 @@ Homestead.json
 
 # Docker bind-mount root (R92) — nginx logs, mysql data, redis data
 var/
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+.idea/
+.vscode/
+
