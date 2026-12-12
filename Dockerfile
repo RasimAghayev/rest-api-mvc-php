@@ -24,7 +24,7 @@
 
 # syntax=docker/dockerfile:1
 
-ARG PHP_IMAGE=php:8.1-fpm-alpine3.19
+ARG PHP_IMAGE=php:8.4-fpm-alpine3.19
 # Tag-pinned, not digest-pinned: this build environment has no live registry
 # access to resolve today's sha256 for PHP_IMAGE. Pin explicitly before
 # production use:
